@@ -703,6 +703,15 @@ nav #menu ul a:hover {
         font-size: 28px;
     }
 
+    #banner img,
+    .sobre-image img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        border-radius: 0;
+        max-height: none;
+    }
+
     .sobre-content {
         gap: 40px;
     }
